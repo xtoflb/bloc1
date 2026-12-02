@@ -110,14 +110,14 @@ services:
 - Lancez le service :
 
 ```bash
-docker compose up -d --build
+sudo docker compose up -d --build
 ```
 
 Vérifiez :
 
 ```bash
-docker compose ps
-docker compose logs
+sudo docker compose ps
+sudo docker compose logs
 ```
 
 - Testez depuis votre poste :
