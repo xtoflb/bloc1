@@ -335,8 +335,12 @@ docker image ls
 ss -lntp
 ```
 
-Cette phase travaille directement la compétence liée au traitement d’incidents et à l’assistance autour d’un service informatique. 
-
+Si votre site web utilise PHP, changez l'image utilisée dans le Dockerfile. L'image php:apache contient Apache et le module PHP. Le dossier servi est /var/www/html, et non /usr/local/apache2/htdocs. Les étudiants sans PHP gardent httpd, ce qui est plus léger.
+```bash
+FROM php:8.3-apache
+COPY ./portfolio /var/www/html
+EXPOSE 80
+```
 ---
 
 ## Transition vers l’activité 2
