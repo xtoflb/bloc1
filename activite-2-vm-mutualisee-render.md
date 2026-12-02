@@ -97,6 +97,7 @@ Il centralise la définition des services, ports, réseaux, volumes et variables
 - Créez, dans le dossier portfolio-docker-public/ un fichier `compose.yaml` adapté à la convention fournie par l’enseignant. Vous utiliserez un port fourni par l'enseignant, en annexe. Docker Compose permet de définir vos besoins, en suivant l'exemple ci-dessous :
 
 ```yaml
+name: portfolio-prenom-nom
 services:
   portfolio:
     build: .
